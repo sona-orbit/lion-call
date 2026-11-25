@@ -1,5 +1,47 @@
 [
  {
+  "slug": "kids-bedtime-stalling",
+  "date": "2026-11-25",
+  "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/lion-call/runs/2026-11-25-kids-bedtime-stalling",
+  "langs": {
+   "zh-Hant": {
+    "title": "孩子睡前拖拖拉拉、不肯上床怎麼辦？固定順序與 6 個做法",
+    "desc": "孩子一到睡前就要喝水、再玩一下、再講一個故事？依美國兒科醫學會的建議，整理睡多久才夠、刷牙讀書上床的固定順序、睡前一小時關螢幕，以及拖延時怎麼接。",
+    "hero_alt": "黏土插畫：頭上掛著小燈的黏土安康魚拿著電話，旁邊穿睡衣的小孩背影正走向床邊，房間燈光昏暗，旁邊是戴警帽的黏土獅子雷歐警長"
+   },
+   "zh-Hans": {
+    "title": "孩子睡前拖拖拉拉、不肯上床怎么办？固定顺序与 6 个做法",
+    "desc": "孩子一到睡前就要喝水、再玩一下、再讲一个故事？依美国儿科医学会的建议，整理睡多久才够、刷牙读书上床的固定顺序、睡前一小时关屏幕，以及拖延时怎么接。",
+    "hero_alt": "黏土插画：头上挂著小灯的黏土安康鱼拿著电话，旁边穿睡衣的小孩背影正走向床边，房间灯光昏暗，旁边是戴警帽的黏土狮子雷欧警长"
+   },
+   "en": {
+    "title": "Kids Stalling at Bedtime? A Set Routine and 6 Tips That Help",
+    "desc": "Water, one more game, one more story? Using AAP advice: sleep needs by age, a brush-book-bed routine, screens off an hour early, and how to handle stalling.",
+    "hero_alt": "Clay illustration: a clay anglerfish with a little lantern on its head holds a phone, while a child in pajamas, seen from behind, walks toward a bed in a dimly lit room, with Sheriff Leo, a clay lion in a police cap, nearby"
+   },
+   "es": {
+    "title": "Mi hijo pone excusas para acostarse: rutina fija y 6 consejos",
+    "desc": "¿Agua, un juego más, un cuento más? Con consejos de la AAP: horas de sueño por edad, rutina cepillo-cuento-cama, pantallas apagadas 1 hora antes y qué hacer.",
+    "hero_alt": "Ilustración de plastilina: un rape de plastilina con un lucecita en la cabeza sostiene un teléfono, mientras un niño en pijama, visto de espaldas, camina hacia una cama en una habitación con poca luz, con el Comisario Leo, un león de plastilina con gorra de policía, al lado"
+   },
+   "de": {
+    "title": "Kind zögert das Schlafengehen hinaus? Routine und 6 Tipps",
+    "desc": "Noch Wasser, noch ein Spiel, noch eine Geschichte? AAP-Rat: Schlafbedarf nach Alter, feste Routine, Bildschirme 1 Std. früher aus, Umgang mit Hinauszögern.",
+    "hero_alt": "Tonfiguren-Illustration: Ein Anglerfisch aus Ton mit einer kleinen Laterne auf dem Kopf hält ein Telefon, während ein Kind im Schlafanzug, von hinten gesehen, in einem schwach beleuchteten Zimmer auf ein Bett zugeht, daneben Sheriff Leo, ein Knetlöwe mit Polizeimütze"
+   },
+   "fr": {
+    "title": "Enfant qui traîne au coucher ? Routine fixe et 6 conseils",
+    "desc": "De l'eau, un jeu, une histoire de plus ? D'après l'AAP : sommeil par âge, routine brosse-livre-lit, écrans éteints 1 h avant, comment réagir.",
+    "hero_alt": "Illustration en argile : une baudroie en argile avec une petite lanterne sur la tête tient un téléphone, tandis qu'un enfant en pyjama, vu de dos, marche vers un lit dans une pièce faiblement éclairée, avec le shérif Léo, un lion en pâte à modeler coiffé d'une casquette de police, à côté"
+   },
+   "pt-BR": {
+    "title": "Criança enrola na hora de dormir? Rotina fixa e 6 dicas",
+    "desc": "Água, mais um jogo, mais uma história? Com a AAP: sono por idade, rotina escovar-ler-dormir, telas desligadas uma hora antes e como lidar com a enrolação.",
+    "hero_alt": "Ilustração em argila: um peixe-pescador de argila com uma lanterninha na cabeça segura um celular, enquanto uma criança de pijama, vista de costas, caminha até a cama em um quarto na penumbra, com o Xerife Leo, um leão de massinha de quepe, ao lado"
+   }
+  }
+ },
+ {
   "slug": "kids-wont-tidy-up-or-brush-teeth",
   "date": "2026-11-17",
   "run": "/Users/johnkeng/Works/自製 Apple APP/官網SEO/部落格/lion-call/runs/2026-11-17-kids-wont-tidy-up-or-brush-teeth",
