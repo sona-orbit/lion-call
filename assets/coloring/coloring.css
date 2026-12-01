@@ -30,7 +30,7 @@
 .c-card { display: flex; flex-direction: column; background: var(--card); border-radius: 1.75rem; box-shadow: var(--clay-sm); padding: .75rem; }
 .c-card[hidden] { display: none; }
 .c-open { display: block; border: 0; padding: 0; background: #fff; border-radius: 1.25rem; overflow: hidden; cursor: pointer; }
-.c-open canvas, .c-open img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; }
+.c-open img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: contain; }   /* 26 張裡有 8 張不是 3:4，留白不拉伸 */
 .c-card h3 { font-size: 1.0625rem; margin: .75rem .375rem .125rem; }
 .c-level { margin: 0 .375rem; color: var(--mute); font-size: .875rem; }
 .c-acts { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .5rem; margin-top: auto; padding-top: .75rem; }
@@ -52,15 +52,15 @@ html.c-lock { overflow: hidden; }
 .d-top { display: flex; align-items: center; gap: .5rem; padding: max(.5rem, env(safe-area-inset-top)) .75rem .5rem; }
 .d-top h2 { font-size: 1.0625rem; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; min-width: 0; }
 .d-ref { width: 2.75rem; height: 2.75rem; flex: none; padding: 0; border: 0; border-radius: 50%; overflow: hidden; background: none; box-shadow: 0 0 0 3px var(--gold); cursor: pointer; }
-.d-ref img { width: 100%; height: 100%; display: block; }
+.d-ref img { width: 100%; height: 100%; display: block; object-fit: contain; }
 .d-btn { font: inherit; font-weight: 700; font-size: .9375rem; color: var(--sky-ink); background: var(--tray); border: 0; border-radius: 1rem; min-width: 2.75rem; min-height: 2.75rem; padding: .25rem .75rem; display: inline-flex; gap: .4rem; align-items: center; justify-content: center; cursor: pointer; white-space: nowrap; }
 .d-btn svg { width: 1.375rem; height: 1.375rem; flex: none; fill: none; stroke: currentColor; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
 .d-btn:disabled { opacity: .35; cursor: default; }
 .d-btn.ask { background: #C83A2B; color: #fff; }
 .d-btn[aria-pressed="true"] { background: var(--gold); color: var(--on-gold); }
 .d-stage { overflow: auto; display: grid; padding: .25rem .75rem; overscroll-behavior: contain; container-type: size; }
-.d-paper { position: relative; margin: auto; background: #fff; border-radius: .75rem; box-shadow: 0 24px 50px -20px rgba(4,2,30,.9); width: min(100cqw, 75cqh); aspect-ratio: 3 / 4; }
-.d-paper.zoom { width: calc(2 * min(100cqw, 75cqh)); }
+.d-paper { position: relative; margin: auto; background: #fff; border-radius: .75rem; box-shadow: 0 24px 50px -20px rgba(4,2,30,.9); width: min(100cqw, 100cqh * var(--r, .75)); aspect-ratio: var(--r, .75); }   /* --r 由 coloring.js 依那張圖設定 */
+.d-paper.zoom { width: calc(2 * min(100cqw, 100cqh * var(--r, .75))); }
 .d-paper canvas { display: block; width: 100%; height: 100%; border-radius: .75rem; cursor: pointer; touch-action: pan-x pan-y pinch-zoom; -webkit-tap-highlight-color: transparent; }
 .d-paper canvas:focus { outline: none; }
 .d-paper canvas:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }

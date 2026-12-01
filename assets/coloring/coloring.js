@@ -13,7 +13,7 @@
   const save = () => { try { localStorage.setItem(key(), JSON.stringify(fills)); } catch {} };
 
   function analyse(img) {
-    W = cv.width = img.naturalWidth; H = cv.height = img.naturalHeight;
+    W = cv.width = img.naturalWidth; H = cv.height = img.naturalHeight; cv.parentElement.style.setProperty("--r", W / H);
     g.globalCompositeOperation = "source-over"; g.fillStyle = "#fff"; g.fillRect(0, 0, W, H); g.drawImage(img, 0, 0);
     const d = g.getImageData(0, 0, W, H).data, N = W * H, white = new Uint8Array(N);
     for (let i = 0; i < N; i++) white[i] = d[i * 4] > 128 ? 1 : 0;
