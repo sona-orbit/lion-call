@@ -129,10 +129,11 @@
   const get = () => { try { return localStorage.getItem(KEY); } catch { return null; } }, put = (v) => { try { localStorage.setItem(KEY, v); } catch {} };
   const ga = () => { const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + cfg.ga; document.head.append(s);
     window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); }; gtag("js", new Date());
-    gtag("config", cfg.ga, { allow_google_signals: false, allow_ad_personalization_signals: false, page_location: location.origin + location.pathname }); };
+    gtag("config", cfg.ga, { allow_google_signals: false, allow_ad_personalization_signals: false, page_location: location.origin + location.pathname });
+    document.addEventListener("click", (e) => { const a = e.target.closest && e.target.closest("a[href*='apps.apple.com/']"); if (a) gtag("event", "download_click", { link_url: a.href, link_text: "coloring" }); }, true); };
   const show = () => { const on = get() === "yes"; box.querySelector(".off").hidden = on; box.querySelector(".on").hidden = !on; };
   box.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return;
-    if (b.dataset.g === "yes") { put("yes"); ga(); show(); }
+    if (b.dataset.g === "yes") { put("yes"); if (!window.gtag) ga(); show(); }
     else { put("no"); window["ga-disable-" + cfg.ga] = true; document.cookie.split(";").map((c) => c.split("=")[0].trim()).filter((c) => c.startsWith("_ga")).forEach((c) => { for (const d of ["", ";domain=" + location.hostname, ";domain=.github.io"]) document.cookie = c + "=;max-age=0;path=/" + d; }); location.reload(); } });
   show(); if (get() === "yes") ga();
 })();
