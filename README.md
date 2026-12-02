@@ -2,7 +2,7 @@
 
 Lion on the Line is an iPhone and iPad app for parents of young children. Pick a character from the animal village and an everyday task such as mealtime, tidying up or brushing teeth, and the character phones your child to ask for help. Each time your child does it, you mark it and the character cheers. Works on one phone, or on two devices on the same Wi-Fi.
 
-[Website](https://sona-orbit.github.io/lion-call/) · [App Store](https://apps.apple.com/app/id6835566625) · [How to use it, and help](https://sona-orbit.github.io/lion-call/support/) · [Privacy](https://sona-orbit.github.io/lion-call/privacy/)
+[Website](https://sonaorbit.app/lion-call/) · [App Store](https://apps.apple.com/app/id6835566625) · [How to use it, and help](https://sonaorbit.app/lion-call/support/) · [Privacy](https://sonaorbit.app/lion-call/privacy/)
 
 ## Features
 
@@ -17,12 +17,12 @@ Lion on the Line is an iPhone and iPad app for parents of young children. Pick a
 
 ## Guides
 
-- [Kids Stalling at Bedtime? A Set Routine and 6 Tips That Help](https://sona-orbit.github.io/lion-call/blog/kids-bedtime-stalling/)
-- [Kids Won't Pick Up Toys or Brush Teeth? 5 Ways to Help](https://sona-orbit.github.io/lion-call/blog/kids-wont-tidy-up-or-brush-teeth/)
+- [Kids Stalling at Bedtime? A Set Routine and 6 Tips That Help](https://sonaorbit.app/lion-call/blog/kids-bedtime-stalling/)
+- [Kids Won't Pick Up Toys or Brush Teeth? 5 Ways to Help](https://sonaorbit.app/lion-call/blog/kids-wont-tidy-up-or-brush-teeth/)
 
 ## About this repository
 
-- Source of the Lion on the Line website, served by GitHub Pages at https://sona-orbit.github.io/lion-call/
+- Source of the Lion on the Line website, served by GitHub Pages at https://sonaorbit.app/lion-call/
 - Pages in nine languages: English, 繁體中文, 简体中文, 日本語, 한국어, Español, Deutsch, Français, Português (Brasil).
 - Static HTML and CSS, no build step on this repository.
 - Published by Sona Orbit. Issues and pull requests are turned off; to report a problem, use "report a problem" in the app's Settings.
